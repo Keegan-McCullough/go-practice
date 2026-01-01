@@ -1,0 +1,4 @@
+INFO app started
+ERROR failed to connect to db
+WARN retrying
+ERROR timeout
